@@ -26,9 +26,7 @@ The main goals for Sprint 2 were to implement and refine the system's core funct
 | Statistics Module Completion | 2025-04-01 |
 | System Testing and Feedback Handling | 2025-04-03 |
 | Sprint 2 Review and Report Submission | 2025-04-05 |
-# 5.Sprint 2 Outcomes
-The team successfully completed core development goals, including mobile rental flow, scooter status tracking, and admin-side feedback/statistics features. Testing identified several bugs (e.g., map load failure, login fallback, incorrect state refresh), and partial fixes were implemented. Visualizations in the admin panel enhanced system usability, and user feedback submission was integrated. Final system testing is ongoing and will continue into Sprint 3.
-# 6.Meeting Minutes and Attendance
+# 5.Meeting Minutes and Attendance
 | Date | Attendees | Key Discussion Points | Actions Agreed |
 | Mar 25 | All members | Prioritized mobile-side development | Assigned map and rental tasks |
 | Mar 27 | Front + Back-End Devs | Integrated scooter API and order update logic | Began mobile testing |
